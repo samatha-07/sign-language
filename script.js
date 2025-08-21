@@ -28,7 +28,6 @@ let levelData = {
   'x': 'images/x.png',
   'y': 'images/y.png',
   'z': 'images/z.png',
-  '0': 'images/0.png',
   '1': 'images/1.png',
   '2': 'images/2.png',
   '3': 'images/3.png',
@@ -115,7 +114,6 @@ function startLevel(level) {
       break;
     case 2:
       levelData = {
-        '0': 'images/0.png',
         '1': 'images/1.png',
         '2': 'images/2.png',
         '3': 'images/3.png',
