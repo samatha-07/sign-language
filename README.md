@@ -1,6 +1,3 @@
-Got it 👍 I’ll make a **merged README** — short & recruiter-friendly at the top, then detailed info below so anyone exploring deeper gets the full context. Here’s the final one for your **Sign Language Project** 👇
-
----
 
 # Sign Language Detection
 
@@ -59,13 +56,7 @@ sign-language/
 
 ## 👩‍💻 Author
 
-Built with dedication by **R. Samatha (Sammie)**
+Built with dedication by **R. Samatha**
 
 * GitHub: [samatha-07](https://github.com/samatha-07)
-* LinkedIn: *(add your LinkedIn link here for recruiters!)*
-
----
-
-This way, **top part is short + crisp** → perfect for recruiters skimming, and **bottom part is detailed** → perfect for anyone curious about the tech.
-
-👉 Do you want me to also make a **fancier version with badges (stars, forks, tech stack icons, etc.)**, or keep it **minimal and professional**?
+* LinkedIn: https://linkedin.com/in/samatha-reddy05
