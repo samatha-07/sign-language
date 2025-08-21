@@ -106,3 +106,18 @@ input[type="text"] {
 .page#levelPage img:hover {
   transform: scale(1.2);
 }
+
+.credits {
+  position: fixed;
+  bottom: 10px;
+  right: 15px;
+  font-size: 14px;
+  color: #777;
+  font-family: Arial, sans-serif;
+  opacity: 0.8;
+}
+
+.credits:hover {
+  color: #000;
+  opacity: 1;
+}
