@@ -1,0 +1,108 @@
+body {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  background: url('bg.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.page {
+  display: none;
+  width: 90%;
+  max-width: 600px;
+  background: rgba(238, 220, 210, 0.8);
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.note{
+  color: gray;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.page.active {
+  display: block;
+}
+
+button {
+  margin: 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #AB6E57;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: #C28343;
+  transform: scale(1.05);
+}
+
+input[type="text"] {
+  width: calc(100% - 24px);
+  padding: 12px;
+  margin: 10px 0;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.progress-bar {
+  width: 100%;
+  background-color: #f3f3f3;
+  border-radius: 6px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.progress {
+  width: 0;
+  height: 20px;
+  background-color: #4caf50;
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+.progress-text {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.page h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+#searchResult img {
+  max-width: 150px;
+  height: auto;
+  margin-top: 10px;
+  transition: transform 0.3s ease;
+}
+
+#searchResult img:hover {
+  transform: scale(1.2);
+}
+
+.page#learningPage img,
+.page#levelPage img {
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.page#learningPage img:hover,
+.page#levelPage img:hover {
+  transform: scale(1.2);
+}
